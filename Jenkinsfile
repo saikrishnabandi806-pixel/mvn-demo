@@ -7,7 +7,7 @@ pipeline {
                 git branch: 'main',
                     url: 'git@github.com:saikrishnabandi806-pixel/mvn-demo.git'
 
-                sh 'mvn clean test package'
+                sh 'mvn clean package'
             }
         }
 
