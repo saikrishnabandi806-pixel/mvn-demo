@@ -7,7 +7,7 @@ pipeline {
         MAVEN_HOME = tool 'Maven'
 
         // Nexus
-        NEXUS_URL = 'http://65.0.81.124:8081/repository/maven-releases'
+        NEXUS_URL = 'http://65.0.81.124:8081'
         NEXUS_REPOSITORY = 'maven-releases'
 
         // Application
