@@ -29,7 +29,7 @@ pipeline {
 
                 git branch: 'main',
                     credentialsId: 'github-ssh',
-                    url: 'git@github.com:saikrishnabandi806-pixel/java-maven-demo.git'
+                    url: 'git@github.com:saikrishnabandi806-pixel/mvn-demo.git'
             }
         }
 
